@@ -146,7 +146,7 @@ cmp-ok( # begin: rate-chill task: 10
 cmp-ok( # begin: rate-turkish task: 10
     rate-activity(::('Turkish')),
     '~~',
-    ::('Answer'):U,
+    ::('Answer'),
     'A Turkish restaurant gets an inconclusive response',
 ); # end: rate-turkish
 
@@ -181,7 +181,7 @@ cmp-ok( # begin: rate-horror task: 10
 cmp-ok( # begin: rate-tictactoe task: 10
     rate-activity(::('TicTacToe')),
     '~~',
-    ::('Answer'):U,
+    ::('Answer'),
     'A game of tic-tac-toe gets an inconclusive response',
 ); # end: rate-tictactoe
 
@@ -216,21 +216,21 @@ cmp-ok( # begin: rate-long-walk task: 10
 cmp-ok( # begin: rate-mid-walk-low task: 10
     rate-activity(::('Walk')(3)),
     '~~',
-    ::('Answer'):U,
+    ::('Answer'),
     'A 3km walk gets an inconclusive response',
 ); # end: rate-mid-walk-low
 
 cmp-ok( # begin: rate-mid-walk-high task: 10
     rate-activity(::('Walk')(5)),
     '~~',
-    ::('Answer'):U,
+    ::('Answer'),
     'A 5km walk gets an inconclusive response',
 ); # end: rate-mid-walk-high
 
 cmp-ok( # begin: rate-mid-walk-pi task: 10
     rate-activity(::('Walk')(π)),
     '~~',
-    ::('Answer'):U,
+    ::('Answer'),
     'A πkm walk gets an inconclusive response',
 ); # end: rate-mid-walk-pi
 
