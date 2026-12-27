@@ -1,7 +1,7 @@
 unit module CryptoSquare;
 
 sub crypto-square ($text is copy) is export {
-    $text.=lc.=subst(/<:!Ll + :!Nd>/, :g);
+    $text.=lc.=subst(/<-:Ll -:Nd>/, :g);
     return '' unless $text;
     my $c = 1;
     $c++ while $c² < $text.chars;
