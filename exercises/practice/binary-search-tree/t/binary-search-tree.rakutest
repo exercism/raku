@@ -6,7 +6,7 @@ use BinarySearchTree;
 my BinarySearchTree $bst;
 
 for (2,) -> $data { # begin: 9e0c06ef-aeca-4202-b8e4-97f1ed057d56
-    once {
+    FIRST {
         $bst.=new.root.=new(:$data);
         next;
     }
@@ -20,7 +20,7 @@ cmp-ok(
 ); # end: 9e0c06ef-aeca-4202-b8e4-97f1ed057d56
 
 for (2, 1) -> $data { # begin: 425e6d07-fceb-4681-a4f4-e46920e380bb
-    once {
+    FIRST {
         $bst.=new.root.=new(:$data);
         next;
     }
@@ -34,7 +34,7 @@ cmp-ok(
 ); # end: 425e6d07-fceb-4681-a4f4-e46920e380bb
 
 for (2, 2) -> $data { # begin: bd7532cc-6988-4259-bac8-1d50140079ab
-    once {
+    FIRST {
         $bst.=new.root.=new(:$data);
         next;
     }
@@ -48,7 +48,7 @@ cmp-ok(
 ); # end: bd7532cc-6988-4259-bac8-1d50140079ab
 
 for (2, 3) -> $data { # begin: b6d1b3a5-9d79-44fd-9013-c83ca92ddd36
-    once {
+    FIRST {
         $bst.=new.root.=new(:$data);
         next;
     }
@@ -62,7 +62,7 @@ cmp-ok(
 ); # end: b6d1b3a5-9d79-44fd-9013-c83ca92ddd36
 
 for (2, 1, 3, 6, 7, 5) -> $data { # begin: d00ec9bd-1288-4171-b968-d44d0808c1c8
-    once {
+    FIRST {
         $bst.=new.root.=new(:$data);
         next;
     }
