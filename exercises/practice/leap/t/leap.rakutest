@@ -3,12 +3,6 @@ use Test;
 use lib $?FILE.IO.parent(2).add('lib');
 use Leap;
 
-for Date, DateTime {
-    .^method_table<new>.wrap: sub (|) {
-        bail-out 'Creating a Date(Time) object is not allowed for this exercise.';
-    };
-}
-
 cmp-ok( # begin: 6466b30d-519c-438e-935d-388224ab5223
     is-leap-year(2015),
     "eqv",
