@@ -1,8 +1,10 @@
 #!/usr/bin/env raku
 use Test;
 use YAMLish;
-use lib ( my $base-dir = $?FILE.IO.resolve.parent(3) ).add('lib');
+use lib $?FILE.IO.resolve.parent(3).add('lib');
 use Exercism::Generator;
+
+my $base-dir = $?FILE.IO.resolve.parent(3);
 
 bail-out unless $Exercism::Generator::ProblemSpecsDir;
 for $base-dir.add('exercises/practice').dir.sort {
