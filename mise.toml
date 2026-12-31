@@ -1,0 +1,29 @@
+[tools]
+mutsu = "2.1.0"
+rakudo = "2026.11"
+rakupp = "5.13.0"
+
+[tool_alias]
+mutsu = "github:tokuhirom/mutsu"
+rakudo = "asdf:m-dango/asdf-raku"
+rakupp = "github:ash/rakupp"
+
+[settings]
+experimental = true
+
+[hooks]
+postinstall = '''
+zef install . --deps-only --/test
+zef install App::Prove6 --/test
+bin/fetch-configlet
+'''
+
+[tasks.generate-practice-exercise]
+usage = 'arg "<slug>"'
+run = '''
+bin/configlet sync --exercise ${usage_slug?} --update --docs --filepaths --metadata --tests
+bin/exercise-gen.raku ${usage_slug?}
+'''
+
+[tasks.test]
+run = 'prove6 --exec "${exec:-raku}" t exercises/practice/*/.meta'

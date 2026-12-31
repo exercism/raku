@@ -13,24 +13,20 @@ Help us keep Exercism welcoming. Please read and abide by the
 
 ## Setup
 
-Use the command `just setup` provided by the `justfile`.
+[Mise](https://mise.jdx.dev/) is used to manage installing the latest implementations of Raku along with the needed dependencies.
+The setup is done automatically with the devcontainer, or can be done manually by running `mise install`.
 
-## Adding and Updating Exercises
+## Adding/Updating an Exercise
 
-Use the commands `just create-practice-exercise` and `just generate-practice-exercise` provided by the `justfile`.
+Each exercise should have a `template-data.yaml` file inside a directory named `.meta` (please add one if the exercise does not have one yet).
+This is used by the `exercise-gen.raku` script in the `bin` directory to generate the module and test for an exercise.
+Documentation for the generator can be found in the `bin` directory.
+
+Running `mise generate-practice-exercise <slug>` will sync with `configlet` and generate the specified exercise.
 
 ## Running The Tests
 
-Run `just test-practice-example` to run the exercise test against the example implementation.
-Use `'*'` as the slug to run all tests.
-
-Examples:
-
-```shell
-just test-practice-example hello-world
-just test-practice-example \*
-just test-practice-example '*'
-```
+Run `mise test` to run all of the exercise tests.
 
 Run `bin/verify-exercises-in-docker` to run tests in the track's test runner Docker image.
 
