@@ -133,7 +133,7 @@ cmp-ok( # begin: 3f6c408c-4331-42b6-bb6c-3ad0823e568a
     deli-order(customer=>"Ugo", ticket=>72),
     "eq",
     "Ugo, you are the 72nd customer we serve today. Thank you!",
-    "format non-exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12",
+    "format exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12",
 ); # end: 3f6c408c-4331-42b6-bb6c-3ad0823e568a
 
 cmp-ok( # begin: 8db52cd9-9689-413f-a812-6c36fcfd0d07
@@ -147,7 +147,7 @@ cmp-ok( # begin: b37c332d-7f68-40e3-8503-e43cbd67a0c4
     deli-order(customer=>"John", ticket=>100),
     "eq",
     "John, you are the 100th customer we serve today. Thank you!",
-    "format exceptional ordinal numeral 100",
+    "format non-exceptional ordinal numeral 100",
 ); # end: b37c332d-7f68-40e3-8503-e43cbd67a0c4
 
 cmp-ok( # begin: 0375f250-ce92-4195-9555-00e28ccc4d99
