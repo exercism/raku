@@ -82,7 +82,7 @@ class Bowling {
     method score {
         X::Bowling::GameInProgress.new.throw if $.is-complete.not;
 
-        return sum gather {
+        return sum grep { .defined }, gather {
             for ^@!frames -> $i {
                 given @!frames[$i] {
                     .take for .rolls;
