@@ -237,7 +237,7 @@ for (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 6) -> $pins {
 throws-like(
     { $game.roll(10) },
     X::Bowling::TooManyPins,
-    "the second bonus rolls after a strike in the last frame cannot be a strike if the first one is not a strike",
+    "the second bonus roll after a strike in the last frame cannot be a strike if the first one is not a strike",
     :message(/^ "Pin count exceeds pins on the lane" $/),
 ); # end: 6380495a-8bc4-4cdb-a59f-5f0212dbed01
 
