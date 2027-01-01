@@ -18,7 +18,7 @@
       "t/leap.rakutest"
     ],
     "example": [
-      ".meta/solutions/standard/lib/Leap.rakumod"
+      ".meta/solutions/lib/Leap.rakumod"
     ]
   },
   "blurb": "Determine whether a given year is a leap year.",
